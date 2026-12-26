@@ -1,1 +1,3 @@
-https://raw.githubusercontent.com/YOUR_USERNAME/test/refs/heads/main/plivowait120.xml
+<Response>
+    <Wait length="120"/>
+</Response>
